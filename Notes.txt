@@ -1,0 +1,19 @@
+Forms in html:
+        ->Forms tags are used for sending data to backend using action attribute
+        ->Action attribute is used for providing an api which was created by using java or python
+            or any other backend tech
+        ->form is going to work as a container which wraps 
+        Forms in html:
+            Forms tags are used for sending data to backend using action attribute
+            Common attributes of <form> tag:
+                1. action: Specifies the URL where form data is sent after submission.
+                2. method: Defines the HTTP method ("get" or "post") used to send data.
+                3. enctype: Sets the encoding type for form data (important for file uploads).
+                4. target: Specifies where to display the response (e.g., "_blank" for new tab).
+                5. autocomplete: Enables or disables autofill for form fields.
+                6. novalidate: Disables default validation when submitting the
+
+                7. input: type=text,email,password,number,radio,checkbox,date,file,button,reset,submit
+                8. select:
+                9. textarea:
+                10. button:
